@@ -1,33 +1,44 @@
-# Hello, I'm Andrés Suárez 👋
+# Hi, I'm Andrés Suárez 👋
 
-## Senior Full Stack Developer | GIS Expert | Web Scrapper Specialist
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Leaflet](https://img.shields.io/badge/-Leaflet-%231EB1FC?style=for-the-badge&logo=Leaflet&logoColor=white)
-![PostGIS](https://img.shields.io/badge/-PostGIS-%23316192.svg?style=for-the-badge&logo=PostgreSQL&logoColor=white)
-![Cypress](https://img.shields.io/badge/cypress-%23232F3E?style=for-the-badge&logo=cypress&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-%233399CC.svg?style=for-the-badge&logo=Amazon-DynamoDB&logoColor=white)
+**Independent consultant and Forward Deployed Engineer** in Cali, Colombia. 9+ years shipping SaaS, cloud, AI and GIS systems for teams in 12 countries.
 
-Welcome to my GitHub profile! I'm a passionate software developer with over 7 years of experience crafting innovative solutions across a broad range of technologies. From dynamic web applications to complex GIS and web scrapping projects, my journey has been driven by a love for solving problems and pushing the boundaries of what's possible.
+Your product was built fast, by an agency, a freelancer or an AI. I make it something you can trust, run and afford.
 
-## 🛠️ Skills & Expertise
-Languages & Frameworks: Proficient in JavaScript (React, Node.js, Express), with experience in React Native for mobile development.
-Cloud & DevOps: Extensive experience with AWS (including Lambda, S3, EC2, DynamoDB, and more), emphasizing infrastructure as code, scalability, and security.
-GIS & Web Mapping: Advanced skills in GIS, leveraging Leaflet, PostGIS, OpenLayers, and Mapbox to deliver rich mapping applications.
-Database Management: Skilled in both SQL (MySQL) and NoSQL (MongoDB, DynamoDB) database technologies.
-Testing & Quality Assurance: Expert in testing methodologies using Cypress, Mocha, Jest, and Chai to ensure high-quality software delivery.
+🌐 **[andressuarez.dev](https://www.andressuarez.dev)** · 📅 [Book a free 30-minute call](https://www.andressuarez.dev/contact)
 
-## 🌱 What I'm Learning
-Continuously exploring new technologies and frameworks to stay at the cutting edge.
-Deepening my knowledge in cloud architecture and serverless solutions.
-Expanding my expertise in GIS and real-time data visualization.
+## How I can help
 
-## 🤝 Let's Connect
-I'm always on the lookout for new challenges and opportunities to collaborate. Whether you're interested in discussing a project, sharing ideas, or just saying hi, feel free to reach out!
+- **[Code and architecture audit](https://www.andressuarez.dev/services/code-audit):** find out whether the code you paid for can be trusted, in one to two weeks.
+- **[AWS cost review](https://www.andressuarez.dev/services/cloud-cost):** why the bill is so high, and a plan your team can keep up.
+- **[AI in production](https://www.andressuarez.dev/services/ai-in-production):** take an AI demo that works and make it run for real users.
+- **[Forward Deployed Engineer](https://www.andressuarez.dev/services/forward-deployed):** senior hands inside your team for the hard part, without a months-long hire.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrés-felipe-suárez-villegas-82b6a8154)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/suarezdev96)
+## Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+TypeScript and Node.js on AWS, React and Next.js on the front, PostgreSQL underneath, and LLMs (Bedrock, OpenAI, Anthropic, LangChain) where they earn their place.
+
+## Open source
+
+- **[AudioBaked](https://github.com/andresfelipe9619/AudioBaked):** transcribe, diarize, subtitle and summarize audio, video or links from the command line (WhisperX, yt-dlp, OpenAI).
+- **[Baloto analytics](https://github.com/andresfelipe9619/prophet-playground):** forecasting and expected-value tooling for Colombia's Baloto lottery, where every model has to beat chance before it counts.
+- **[Portfolio](https://github.com/andresfelipe9619/portfolio):** the code behind andressuarez.dev; React 19, prerendered in four languages.
+- **[SES Bounce Dynamo](https://github.com/andresfelipe9619/ses-bounce-dynamo):** a Lambda that records every Amazon SES bounce and complaint in DynamoDB.
+
+More on the [open source page](https://www.andressuarez.dev/oss).
+
+## Let's connect
+
+[![Website](https://img.shields.io/badge/andressuarez.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.andressuarez.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suarezdev96)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/suarezdev96)
+
 ![](https://hit.yhype.me/github/profile?user_id=26072242)
